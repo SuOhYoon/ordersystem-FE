@@ -16,7 +16,7 @@
         </v-col>
         <v-col class="d-flex justy-end">
           <v-btn v-if="isLogined">장바구니</v-btn>
-          <v-btn>상품목록</v-btn>
+          <v-btn :to="'/product/list'">상품목록</v-btn>
           <v-btn v-if="isLogined" :to="'/member/mypage'">마이페이지</v-btn>
           <v-btn v-if="!isLogined" :to="'/member/create'">회원가입</v-btn>
           <v-btn v-if="!isLogined" :to="'/member/login'">로그인</v-btn>
